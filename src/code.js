@@ -1,1 +1,2 @@
-Version 1 restored
+console.log('index.js');
+console.log('version12');

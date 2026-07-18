@@ -1,1 +1,2 @@
-Version 1
+console.log('config.js')
+Version 12
